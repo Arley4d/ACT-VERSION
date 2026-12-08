@@ -1,3 +1,4 @@
+* Arley4dBypassPC v10.2 Corregido el lanzamiendo las roms de N.Switch 2 al emulador.
 * Arley4dBypassPC v9.9 Añadida opción para iniciar sesión en archive.org (NECESARIO)
 * Arley4dBypassPC v9.7 (Mejoras varias)
 * Arley4dBypassPC v9.4 
@@ -9,5 +10,5 @@
 * Arley4dBypassPC v9.2 (Necesario para descargar las nuevas Roms y de PC (EXPERIMENTAL)).
 * Añadidos más de 4900 roms de pc. (Solo actualizar estas si se desea)
 * Arley4dBypassPC v9.1 (Necesario para descargar las nuevas Roms y Updates de N.Switch).
-* Añadidos más de 6000 roms de N.Switch. (Solo actualizar estas si se desea)
+* Añadidos más de 6000 roms de N.Switch. (Solo actualizar estas si se desea)*
 
