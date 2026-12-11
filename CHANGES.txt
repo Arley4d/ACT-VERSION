@@ -1,3 +1,4 @@
+* Arley4dBypassPC v10.3 Mejorada la estabilidad de las ventanas al usar la app.
 * Arley4dBypassPC v10.2 Corregido el lanzamiendo las roms de N.Switch 2 al emulador.
 * Arley4dBypassPC v9.9 Añadida opción para iniciar sesión en archive.org (NECESARIO)
 * Arley4dBypassPC v9.7 (Mejoras varias)
